@@ -64,6 +64,11 @@ const server = http.createServer(async (request, response) => {
     return;
   }
 
+  if (method === "GET" && pathname === "/budget") {
+    sendJson(response, 200, { budget: 1000 });
+    return;
+  }
+
   if (method === "POST" && pathname === "/items") {
     try {
       const body = await readJsonBody(request);
