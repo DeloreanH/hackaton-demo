@@ -53,7 +53,8 @@ const server = http.createServer(async (request, response) => {
         "GET /items/:id",
         "POST /items",
         "PUT /items/:id",
-        "DELETE /items/:id"
+        "DELETE /items/:id",
+        "GET /budget"
       ]
     });
     return;
